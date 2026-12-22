@@ -1,0 +1,2203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vasireddy Coconuts and Pooja Essentials</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FFFBF5',
+            cream: '#F6EDE0',
+            maroon: {
+              DEFAULT: '#6E1B1E',
+              dark: '#4E1215',
+              light: '#8F2D31',
+            },
+            saffron: {
+              DEFAULT: '#D4881C',
+              soft: '#FBF0DC',
+              dark: '#A8670D',
+            },
+            gold: '#C18F3D',
+            espresso: '#2A1C16',
+            earth: '#6E5B52',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: #FFFBF5;
+      color: #2A1C16;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .font-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .glass-nav {
+      background: rgba(255, 251, 245, 0.94);
+      backdrop-filter: blur(10px);
+    }
+    .toast-enter {
+      animation: slideUp 0.28s ease-out forwards;
+    }
+    @keyframes slideUp {
+      from { opacity: 0; transform: translate(-50%, 16px); }
+      to { opacity: 1; transform: translate(-50%, 0); }
+    }
+    .fade-in {
+      animation: fadeIn 0.22s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    @media print {
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col pb-20 md:pb-0">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-maroon-dark text-amber-100 text-xs py-1.5 px-4 no-print">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-3 min-w-0">
+        <span class="inline-flex items-center gap-1.5 truncate">
+          <i data-lucide="truck" class="w-3.5 h-3.5 text-amber-300 shrink-0"></i>
+          <span id="top-delivery-banner">Free delivery on orders ₹499+</span>
+        </span>
+        <span class="hidden sm:inline text-amber-100/40">|</span>
+        <span class="hidden sm:inline-flex items-center gap-1.5 truncate">
+          <i data-lucide="clock" class="w-3.5 h-3.5 text-amber-300 shrink-0"></i>
+          <span id="top-hours-banner">Daily: 6:00 AM – 9:00 PM</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-3 shrink-0">
+        <button id="open-vendor-editor-top" type="button" class="inline-flex items-center gap-1 text-amber-200 hover:text-white underline underline-offset-2 transition">
+          <i data-lucide="store" class="w-3.5 h-3.5"></i>
+          <span>Edit Vendor Details</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-amber-900/10 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <button type="button" data-nav="home" class="flex items-center gap-2.5 text-left shrink-0 group">
+        <div class="w-10 h-10 rounded-full bg-maroon text-amber-200 flex items-center justify-center shadow-sm group-hover:bg-maroon-light transition">
+          <i data-lucide="flame" class="w-5 h-5"></i>
+        </div>
+        <div class="leading-tight">
+          <div id="header-store-name" class="font-display font-bold text-xl sm:text-2xl text-maroon tracking-tight">Vasireddy Coconuts & Pooja Essentials</div>
+          <div class="text-[11px] text-earth hidden sm:block" id="header-store-tagline">Fresh Coconuts, Agarbatti &amp; Pooja Essentials</div>
+        </div>
+      </button>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-1 text-sm font-medium text-espresso/80">
+        <button type="button" data-nav="home" class="nav-link px-3.5 py-2 rounded-full hover:bg-cream hover:text-maroon transition">Home</button>
+        <button type="button" data-nav="shop" class="nav-link px-3.5 py-2 rounded-full hover:bg-cream hover:text-maroon transition">Shop All</button>
+        <button type="button" data-nav="kits" class="nav-link px-3.5 py-2 rounded-full hover:bg-cream hover:text-maroon transition">Pooja Kits</button>
+        <button type="button" data-nav="vendor" class="nav-link px-3.5 py-2 rounded-full hover:bg-cream hover:text-maroon transition">Vendor Info</button>
+        <button type="button" data-nav="orders" class="nav-link px-3.5 py-2 rounded-full hover:bg-cream hover:text-maroon transition">
+          Orders <span id="nav-orders-count" class="hidden ml-1 px-1.5 py-0.5 text-[10px] rounded-full bg-saffron text-white font-semibold">0</span>
+        </button>
+      </nav>
+
+      <!-- Right Actions -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="toggle-wishlist-filter" type="button" title="Saved Items" class="relative p-2.5 rounded-full hover:bg-cream text-espresso transition" aria-label="View saved items">
+          <i data-lucide="heart" class="w-5 h-5"></i>
+          <span id="wishlist-badge" class="hidden absolute top-1 right-1 w-4 h-4 rounded-full bg-maroon text-white text-[10px] font-bold flex items-center justify-center">0</span>
+        </button>
+        <button id="open-cart-btn" type="button" class="inline-flex items-center gap-2 bg-maroon hover:bg-maroon-light text-white px-3.5 py-2 rounded-full text-sm font-semibold shadow-sm transition">
+          <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+          <span class="hidden sm:inline">Cart</span>
+          <span id="cart-badge" class="bg-saffron text-white text-xs font-bold px-1.5 py-0.5 rounded-full min-w-[20px] text-center">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 w-full">
+
+    <!-- HOME VIEW -->
+    <section id="view-home" class="view-section fade-in">
+      <!-- Hero Banner -->
+      <div class="relative overflow-hidden bg-maroon-dark">
+        <img
+          src="../assets/hero.jpg"
+          alt="Traditional pooja thali with lit brass diya, coconut, camphor, marigold flowers and sandalwood agarbatti"
+          class="absolute inset-0 w-full h-full object-cover object-center opacity-55"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-maroon-dark/95 via-maroon-dark/75 to-maroon-dark/30"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-20 lg:py-24 grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 text-white space-y-5">
+            <div class="inline-flex items-center gap-2 bg-amber-400/20 border border-amber-300/35 text-amber-100 text-xs font-medium px-3 py-1 rounded-full">
+              <i data-lucide="sparkles" class="w-3.5 h-3.5 text-amber-300"></i>
+              <span id="hero-badge-location">Pure Pooja Essentials &bull; Same-Day Local Delivery</span>
+            </div>
+            <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-6xl leading-[1.08] tracking-tight">
+              Sacred Essentials for Your Daily Pooja &amp; Festivals
+            </h1>
+            <p class="text-amber-50/90 text-sm sm:text-base max-w-xl leading-relaxed">
+              Fresh coconuts, handcrafted Mysore agarbatti, cold-pressed pooja oils, pure Bhimseni camphor, kumkum, haldi, and complete festival samagri kits delivered straight from your trusted neighborhood store.
+            </p>
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <button type="button" data-nav="shop" class="inline-flex items-center gap-2 bg-saffron hover:bg-saffron-dark text-white font-semibold px-6 py-3 rounded-full shadow-md transition text-sm sm:text-base">
+                <i data-lucide="shopping-basket" class="w-4 h-4"></i>
+                <span>Shop Pooja Items</span>
+              </button>
+              <button type="button" data-nav="vendor" class="inline-flex items-center gap-2 bg-white/15 hover:bg-white/25 text-white border border-white/30 font-semibold px-5 py-3 rounded-full backdrop-blur transition text-sm sm:text-base">
+                <i data-lucide="phone-call" class="w-4 h-4"></i>
+                <span>Contact Store</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Compact Vendor Trust Card inside Hero (Desktop) -->
+          <div class="lg:col-span-5 hidden lg:block">
+            <div class="bg-ivory/95 text-espresso rounded-2xl p-6 shadow-2xl border border-amber-200/70 space-y-4">
+              <div class="flex items-start justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <div class="w-11 h-11 rounded-xl bg-saffron-soft text-maroon flex items-center justify-center shrink-0">
+                    <i data-lucide="store" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <p class="text-[11px] font-semibold uppercase tracking-wider text-saffron-dark">Verified Local Vendor</p>
+                    <h2 id="hero-vendor-name" class="font-display font-bold text-2xl text-maroon leading-tight">Vasireddy Coconuts & Pooja Essentials</h2>
+                  </div>
+                </div>
+                <button type="button" class="open-vendor-editor-btn text-xs font-semibold text-maroon hover:text-saffron-dark px-2.5 py-1 rounded-full bg-cream transition">Edit</button>
+              </div>
+              <div class="space-y-2.5 text-sm border-y border-amber-900/10 py-3.5">
+                <div class="flex items-start gap-2.5">
+                  <i data-lucide="user" class="w-4 h-4 text-saffron shrink-0 mt-0.5"></i>
+                  <div><span class="text-earth text-xs block">Owner / Proprietor</span><strong id="hero-owner-name" class="font-semibold">Vasireddy Durga Prasada Rao</strong></div>
+                </div>
+                <div class="flex items-start gap-2.5">
+                  <i data-lucide="phone" class="w-4 h-4 text-saffron shrink-0 mt-0.5"></i>
+                  <div><span class="text-earth text-xs block">Phone / WhatsApp</span><strong id="hero-phone" class="font-semibold">+91 98852 34312</strong></div>
+                </div>
+                <div class="flex items-start gap-2.5">
+                  <i data-lucide="map-pin" class="w-4 h-4 text-saffron shrink-0 mt-0.5"></i>
+                  <div><span class="text-earth text-xs block">Store Address</span><span id="hero-address" class="text-espresso/90">Brodipet Main Road, Near Indian Post Office, Guntur, Andhra Pradesh - 522002</span></div>
+                </div>
+              </div>
+              <div class="grid grid-cols-2 gap-2.5">
+                <button type="button" id="hero-copy-phone" class="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-cream hover:bg-amber-200/60 text-maroon font-semibold text-xs transition">
+                  <i data-lucide="copy" class="w-3.5 h-3.5"></i> Copy Phone
+                </button>
+                <button type="button" id="hero-whatsapp-btn" class="inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-xs transition">
+                  <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> WhatsApp Order
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Category Strip -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-10">
+        <div class="flex items-end justify-between gap-4 mb-5">
+          <div>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-maroon">Shop by Category</h2>
+            <p class="text-xs sm:text-sm text-earth">Tap any category to explore fresh, temple-grade pooja samagri.</p>
+          </div>
+          <button type="button" data-nav="shop" class="text-xs sm:text-sm font-semibold text-maroon hover:text-saffron-dark inline-flex items-center gap-1 shrink-0">
+            View All <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+        <div id="home-categories-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4"></div>
+      </div>
+
+      <!-- Bestsellers -->
+      <div class="bg-cream/60 border-y border-amber-900/10 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+          <div class="flex items-end justify-between gap-4 mb-6">
+            <div>
+              <h2 class="font-display font-bold text-2xl sm:text-3xl text-maroon">Daily Bestsellers</h2>
+              <p class="text-xs sm:text-sm text-earth">Most ordered essentials for morning and evening prayers.</p>
+            </div>
+            <button type="button" data-nav="shop" class="text-xs sm:text-sm font-semibold text-maroon hover:text-saffron-dark inline-flex items-center gap-1 shrink-0">
+              All Items <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <div id="home-bestsellers-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5"></div>
+        </div>
+      </div>
+
+      <!-- Value Promises -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="bg-white rounded-2xl p-4 sm:p-5 border border-amber-900/10 flex items-start gap-3">
+            <div class="w-10 h-10 rounded-xl bg-saffron-soft text-saffron-dark flex items-center justify-center shrink-0">
+              <i data-lucide="leaf" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-semibold text-sm text-espresso">100% Pure &amp; Fresh</h3>
+              <p class="text-xs text-earth mt-0.5">Hand-picked coconuts &amp; authentic oils with zero adulteration.</p>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl p-4 sm:p-5 border border-amber-900/10 flex items-start gap-3">
+            <div class="w-10 h-10 rounded-xl bg-saffron-soft text-saffron-dark flex items-center justify-center shrink-0">
+              <i data-lucide="zap" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-semibold text-sm text-espresso">Same-Day Delivery</h3>
+              <p class="text-xs text-earth mt-0.5">Morning &amp; evening slots available across your area.</p>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl p-4 sm:p-5 border border-amber-900/10 flex items-start gap-3">
+            <div class="w-10 h-10 rounded-xl bg-saffron-soft text-saffron-dark flex items-center justify-center shrink-0">
+              <i data-lucide="message-circle" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-semibold text-sm text-espresso">Easy WhatsApp Order</h3>
+              <p class="text-xs text-earth mt-0.5">Send your cart directly to the store owner in one tap.</p>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl p-4 sm:p-5 border border-amber-900/10 flex items-start gap-3">
+            <div class="w-10 h-10 rounded-xl bg-saffron-soft text-saffron-dark flex items-center justify-center shrink-0">
+              <i data-lucide="shield-check" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <h3 class="font-semibold text-sm text-espresso">Direct Local Pricing</h3>
+              <p class="text-xs text-earth mt-0.5">Fair temple-store rates with bulk &amp; festival discounts.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Compact Mobile Vendor Summary -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 pb-12">
+        <div class="bg-maroon text-white rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div class="space-y-2 max-w-2xl">
+            <p class="text-xs uppercase tracking-wider text-amber-300 font-semibold">Need help or bulk festival orders?</p>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl">Reach Our Store Directly</h2>
+            <p class="text-amber-100/85 text-sm">
+              Owner: <strong id="cta-owner-name" class="text-white">[Owner Name]</strong> &bull;
+              Phone: <strong id="cta-phone" class="text-white">[+91 XXXXX XXXXX]</strong>
+            </p>
+            <p class="text-amber-100/80 text-xs sm:text-sm" id="cta-address">[Shop Address, Area, Bengaluru, Karnataka - PIN]</p>
+          </div>
+          <div class="flex flex-wrap gap-2.5 shrink-0">
+            <button type="button" data-nav="vendor" class="bg-saffron hover:bg-saffron-dark text-white font-semibold px-5 py-2.5 rounded-full text-sm transition inline-flex items-center gap-2">
+              <i data-lucide="info" class="w-4 h-4"></i> Full Vendor Details
+            </button>
+            <button type="button" class="open-vendor-editor-btn bg-white/15 hover:bg-white/25 border border-white/25 text-white font-semibold px-4 py-2.5 rounded-full text-sm transition inline-flex items-center gap-2">
+              <i data-lucide="pencil" class="w-4 h-4"></i> Edit Info
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOP ALL VIEW -->
+    <section id="view-shop" class="view-section hidden fade-in">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+          <div>
+            <h1 class="font-display font-bold text-3xl sm:text-4xl text-maroon">Pooja Samagri Store</h1>
+            <p class="text-sm text-earth mt-1">Browse fresh coconuts, agarbatti, pooja oils, camphor, kumkum, wicks, and brassware.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5 w-full md:w-auto">
+            <div class="relative flex-1 sm:w-64">
+              <i data-lucide="search" class="w-4 h-4 text-earth absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+              <input
+                id="search-input"
+                type="text"
+                placeholder="Search coconut, agarbatti, camphor..."
+                class="w-full pl-10 pr-9 py-2.5 rounded-full border border-amber-900/15 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-saffron/40 focus:border-saffron"
+              />
+              <button id="clear-search-btn" type="button" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-earth hover:text-maroon" aria-label="Clear search">
+                <i data-lucide="x" class="w-4 h-4"></i>
+              </button>
+            </div>
+            <select id="sort-select" class="px-4 py-2.5 rounded-full border border-amber-900/15 bg-white text-sm text-espresso focus:outline-none focus:ring-2 focus:ring-saffron/40">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A – Z</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Pills -->
+        <div id="category-pills" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-4"></div>
+
+        <!-- Active Filter Info -->
+        <div class="flex items-center justify-between text-xs text-earth mb-4">
+          <span id="results-count">Showing 0 items</span>
+          <button id="reset-filters-btn" type="button" class="hidden text-maroon font-semibold hover:underline">Reset filters</button>
+        </div>
+
+        <!-- Products Grid -->
+        <div id="products-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5"></div>
+
+        <!-- Empty Search State -->
+        <div id="empty-products-state" class="hidden text-center py-16 bg-cream/50 rounded-3xl border border-amber-900/10">
+          <i data-lucide="search-x" class="w-10 h-10 text-earth/60 mx-auto mb-3"></i>
+          <h3 class="font-display font-bold text-2xl text-maroon">No matching pooja items found</h3>
+          <p class="text-sm text-earth mt-1">Try searching for coconut, agarbatti, oil, camphor, or clear your filters.</p>
+          <button type="button" id="empty-reset-btn" class="mt-4 px-5 py-2.5 rounded-full bg-maroon text-white text-sm font-semibold hover:bg-maroon-light transition">Show All Items</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- POOJA KITS VIEW -->
+    <section id="view-kits" class="view-section hidden fade-in">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8">
+        <div class="mb-8">
+          <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-saffron-dark bg-saffron-soft px-3 py-1 rounded-full">
+            <i data-lucide="gift" class="w-3.5 h-3.5"></i> Ready-Made Combo Packs
+          </span>
+          <h1 class="font-display font-bold text-3xl sm:text-4xl text-maroon mt-2">Curated Pooja Kits</h1>
+          <p class="text-sm text-earth mt-1 max-w-2xl">Save time and money with complete, temple-ready samagri boxes packed fresh by our store before dispatch.</p>
+        </div>
+        <div id="kits-grid" class="grid md:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <!-- VENDOR INFO VIEW -->
+    <section id="view-vendor" class="view-section hidden fade-in">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-saffron-dark bg-saffron-soft px-3 py-1 rounded-full">
+              <i data-lucide="badge-check" class="w-3.5 h-3.5"></i> Official Vendor Profile
+            </span>
+            <h1 class="font-display font-bold text-3xl sm:text-4xl text-maroon mt-2">Store &amp; Owner Details</h1>
+            <p class="text-sm text-earth mt-1">Customize these details with your real shop name, owner name, address, phone, WhatsApp, and UPI ID.</p>
+          </div>
+          <button type="button" class="open-vendor-editor-btn inline-flex items-center justify-center gap-2 bg-maroon hover:bg-maroon-light text-white px-5 py-2.5 rounded-full text-sm font-semibold shadow-sm transition shrink-0">
+            <i data-lucide="pencil" class="w-4 h-4"></i> Edit Vendor Details
+          </button>
+        </div>
+
+        <div class="bg-white rounded-3xl border border-amber-900/10 shadow-sm overflow-hidden">
+          <div class="bg-gradient-to-r from-maroon to-maroon-light text-white p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <div class="w-16 h-16 rounded-2xl bg-amber-300/20 border border-amber-200/40 flex items-center justify-center shrink-0">
+                <i data-lucide="store" class="w-8 h-8 text-amber-200"></i>
+              </div>
+              <div>
+                <h2 id="v-store-name" class="font-display font-bold text-2xl sm:text-3xl leading-tight">Vasireddy's Coconuts and Pooja Essentials</h2>
+                <p id="v-tagline" class="text-amber-100/85 text-sm mt-0.5">Fresh Coconuts, Agarbatti &amp; Pooja Essentials</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" id="v-call-btn" class="inline-flex items-center gap-1.5 bg-white text-maroon hover:bg-amber-50 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition">
+                <i data-lucide="phone-call" class="w-4 h-4"></i> Call Now
+              </button>
+              <button type="button" id="v-whatsapp-btn" class="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition">
+                <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp
+              </button>
+            </div>
+          </div>
+
+          <div class="p-6 sm:p-8 grid sm:grid-cols-2 gap-5">
+            <div class="bg-cream/55 rounded-2xl p-4 border border-amber-900/10">
+              <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-earth">
+                <i data-lucide="user" class="w-4 h-4 text-saffron"></i> Owner / Proprietor Name
+              </div>
+              <p id="v-owner-name" class="text-base font-semibold text-espresso mt-1.5">[Owner Name]</p>
+            </div>
+
+            <div class="bg-cream/55 rounded-2xl p-4 border border-amber-900/10 flex items-start justify-between gap-2">
+              <div>
+                <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-earth">
+                  <i data-lucide="phone" class="w-4 h-4 text-saffron"></i> Contact Phone Number
+                </div>
+                <p id="v-phone" class="text-base font-semibold text-espresso mt-1.5">[+91 XXXXX XXXXX]</p>
+              </div>
+              <button type="button" data-copy-target="phone" class="copy-vendor-btn p-2 rounded-lg hover:bg-amber-200/50 text-maroon" title="Copy Phone">
+                <i data-lucide="copy" class="w-4 h-4"></i>
+              </button>
+            </div>
+
+            <div class="bg-cream/55 rounded-2xl p-4 border border-amber-900/10 flex items-start justify-between gap-2 sm:col-span-2">
+              <div>
+                <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-earth">
+                  <i data-lucide="map-pin" class="w-4 h-4 text-saffron"></i> Full Shop Address
+                </div>
+                <p id="v-address" class="text-base font-medium text-espresso mt-1.5">[Shop No., Street Name, Area, Bengaluru, Karnataka - PIN]</p>
+              </div>
+              <button type="button" data-copy-target="address" class="copy-vendor-btn p-2 rounded-lg hover:bg-amber-200/50 text-maroon shrink-0" title="Copy Address">
+                <i data-lucide="copy" class="w-4 h-4"></i>
+              </button>
+            </div>
+
+            <div class="bg-cream/55 rounded-2xl p-4 border border-amber-900/10 flex items-start justify-between gap-2">
+              <div>
+                <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-earth">
+                  <i data-lucide="message-square" class="w-4 h-4 text-saffron"></i> WhatsApp Order Number
+                </div>
+                <p id="v-whatsapp" class="text-base font-semibold text-espresso mt-1.5">[+91 XXXXX XXXXX]</p>
+              </div>
+              <button type="button" data-copy-target="whatsapp" class="copy-vendor-btn p-2 rounded-lg hover:bg-amber-200/50 text-maroon" title="Copy WhatsApp">
+                <i data-lucide="copy" class="w-4 h-4"></i>
+              </button>
+            </div>
+
+            <div class="bg-cream/55 rounded-2xl p-4 border border-amber-900/10">
+              <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-earth">
+                <i data-lucide="mail" class="w-4 h-4 text-saffron"></i> Email Address
+              </div>
+              <p id="v-email" class="text-base font-medium text-espresso mt-1.5 break-all">[vendor@example.com]</p>
+            </div>
+
+            <div class="bg-cream/55 rounded-2xl p-4 border border-amber-900/10">
+              <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-earth">
+                <i data-lucide="clock" class="w-4 h-4 text-saffron"></i> Store Hours
+              </div>
+              <p id="v-hours" class="text-base font-medium text-espresso mt-1.5">Daily: 6:00 AM – 9:00 PM</p>
+            </div>
+
+            <div class="bg-cream/55 rounded-2xl p-4 border border-amber-900/10">
+              <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-earth">
+                <i data-lucide="truck" class="w-4 h-4 text-saffron"></i> Delivery Coverage
+              </div>
+              <p id="v-delivery" class="text-base font-medium text-espresso mt-1.5">Same-day delivery in Bengaluru (Free over ₹499)</p>
+            </div>
+
+            <div class="bg-cream/55 rounded-2xl p-4 border border-amber-900/10 flex items-start justify-between gap-2">
+              <div>
+                <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-earth">
+                  <i data-lucide="qr-code" class="w-4 h-4 text-saffron"></i> UPI Payment ID
+                </div>
+                <p id="v-upi" class="text-base font-semibold text-espresso mt-1.5">[yourupi@bank]</p>
+              </div>
+              <button type="button" data-copy-target="upi" class="copy-vendor-btn p-2 rounded-lg hover:bg-amber-200/50 text-maroon" title="Copy UPI ID">
+                <i data-lucide="copy" class="w-4 h-4"></i>
+              </button>
+            </div>
+
+            <div class="bg-cream/55 rounded-2xl p-4 border border-amber-900/10">
+              <div class="flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-earth">
+                <i data-lucide="file-text" class="w-4 h-4 text-saffron"></i> GSTIN / Shop Reg. No.
+              </div>
+              <p id="v-gst" class="text-base font-medium text-espresso mt-1.5">[Optional Registration Number]</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORDERS VIEW -->
+    <section id="view-orders" class="view-section hidden fade-in">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 py-8">
+        <div class="flex items-end justify-between gap-4 mb-6">
+          <div>
+            <h1 class="font-display font-bold text-3xl sm:text-4xl text-maroon">My Orders</h1>
+            <p class="text-sm text-earth mt-1">View your recent pooja item orders, copy receipts, or reorder in one click.</p>
+          </div>
+          <button type="button" data-nav="shop" class="text-sm font-semibold text-maroon hover:underline">Continue Shopping</button>
+        </div>
+        <div id="orders-list" class="space-y-4"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Desktop Footer -->
+  <footer class="bg-maroon-dark text-amber-100/85 mt-12 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-8 text-sm">
+      <div class="space-y-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-full bg-saffron text-white flex items-center justify-center">
+            <i data-lucide="flame" class="w-4 h-4"></i>
+          </div>
+          <span id="footer-store-name" class="font-display font-bold text-2xl text-white">Vasireddy's Coconuts and Pooja Essentials</span>
+        </div>
+        <p class="text-xs leading-relaxed text-amber-100/75" id="footer-tagline">Fresh coconuts, agarbatti, pooja oil, camphor, and complete pooja essentials delivered daily.</p>
+      </div>
+      <div class="space-y-2">
+        <h3 class="text-white font-semibold mb-2">Quick Links</h3>
+        <button type="button" data-nav="home" class="block hover:text-amber-300 transition">Home</button>
+        <button type="button" data-nav="shop" class="block hover:text-amber-300 transition">Shop All Items</button>
+        <button type="button" data-nav="kits" class="block hover:text-amber-300 transition">Pooja Combo Kits</button>
+        <button type="button" data-nav="orders" class="block hover:text-amber-300 transition">My Orders</button>
+      </div>
+      <div class="space-y-2">
+        <h3 class="text-white font-semibold mb-2">Vendor Information</h3>
+        <p class="text-xs">Owner: <span id="footer-owner" class="text-white font-medium">[Owner Name]</span></p>
+        <p class="text-xs">Phone: <span id="footer-phone" class="text-white font-medium">[+91 XXXXX XXXXX]</span></p>
+        <p class="text-xs">Address: <span id="footer-address" class="text-amber-100/90">[Shop Address, Bengaluru]</span></p>
+      </div>
+      <div class="space-y-2">
+        <h3 class="text-white font-semibold mb-2">Store Hours &amp; Payment</h3>
+        <p class="text-xs" id="footer-hours">Daily: 6:00 AM – 9:00 PM</p>
+        <p class="text-xs">UPI: <span id="footer-upi" class="text-white font-medium">[yourupi@bank]</span></p>
+        <p class="text-xs text-amber-200/80">Cash on Delivery &amp; UPI accepted</p>
+      </div>
+    </div>
+    <div class="border-t border-white/10 py-4 px-4 text-center text-xs text-amber-100/60">
+      Ready-to-use local Pooja Storefront &amp; Mobile Web App &bull; Tap &ldquo;Edit Vendor Details&rdquo; anytime to personalize.
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom App Nav -->
+  <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 glass-nav border-t border-amber-900/15 px-2 py-1.5 no-print">
+    <div class="grid grid-cols-5 gap-1 text-[11px] font-medium text-earth">
+      <button type="button" data-nav="home" class="mobile-nav-btn flex flex-col items-center py-1 rounded-xl">
+        <i data-lucide="home" class="w-5 h-5 mb-0.5"></i>
+        <span>Home</span>
+      </button>
+      <button type="button" data-nav="shop" class="mobile-nav-btn flex flex-col items-center py-1 rounded-xl">
+        <i data-lucide="grid" class="w-5 h-5 mb-0.5"></i>
+        <span>Shop</span>
+      </button>
+      <button type="button" data-nav="kits" class="mobile-nav-btn flex flex-col items-center py-1 rounded-xl">
+        <i data-lucide="gift" class="w-5 h-5 mb-0.5"></i>
+        <span>Kits</span>
+      </button>
+      <button type="button" data-nav="vendor" class="mobile-nav-btn flex flex-col items-center py-1 rounded-xl">
+        <i data-lucide="store" class="w-5 h-5 mb-0.5"></i>
+        <span>Vendor</span>
+      </button>
+      <button type="button" id="mobile-cart-btn" class="relative flex flex-col items-center py-1 rounded-xl">
+        <i data-lucide="shopping-bag" class="w-5 h-5 mb-0.5"></i>
+        <span>Cart</span>
+        <span id="mobile-cart-badge" class="hidden absolute top-0.5 right-3 bg-maroon text-white text-[9px] font-bold px-1.5 rounded-full">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Slide-over Cart Drawer -->
+  <div id="cart-overlay" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-[2px] flex justify-end no-print">
+    <div class="w-full max-w-md bg-ivory h-full shadow-2xl flex flex-col">
+      <div class="px-5 py-4 border-b border-amber-900/10 flex items-center justify-between bg-white">
+        <div class="flex items-center gap-2.5">
+          <i data-lucide="shopping-bag" class="w-5 h-5 text-maroon"></i>
+          <h2 class="font-display font-bold text-2xl text-maroon">Your Cart</h2>
+        </div>
+        <button id="close-cart-btn" type="button" class="p-2 rounded-full hover:bg-cream text-espresso" aria-label="Close cart">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+
+      <div id="cart-footer" class="hidden p-5 border-t border-amber-900/10 bg-white space-y-3">
+        <label class="flex items-center justify-between text-xs bg-cream/70 px-3 py-2.5 rounded-xl cursor-pointer">
+          <span class="flex items-center gap-2 font-medium text-espresso">
+            <i data-lucide="gift" class="w-4 h-4 text-saffron"></i>
+            Add Festive Gift Ribbon Wrap (+₹25)
+          </span>
+          <input id="gift-wrap-toggle" type="checkbox" class="w-4 h-4 accent-maroon rounded" />
+        </label>
+
+        <div class="space-y-1.5 text-sm">
+          <div class="flex justify-between text-earth"><span>Subtotal</span><span id="cart-subtotal">₹0</span></div>
+          <div class="flex justify-between text-earth"><span>Delivery Fee <span id="free-delivery-note" class="text-[11px] text-emerald-700 font-medium"></span></span><span id="cart-delivery">₹40</span></div>
+          <div id="gift-wrap-row" class="hidden flex justify-between text-earth"><span>Gift Wrap</span><span>₹25</span></div>
+          <div class="flex justify-between font-bold text-base text-maroon pt-2 border-t border-amber-900/10"><span>Total Payable</span><span id="cart-total">₹0</span></div>
+        </div>
+
+        <button id="proceed-checkout-btn" type="button" class="w-full py-3 rounded-full bg-maroon hover:bg-maroon-light text-white font-semibold text-sm shadow-md transition inline-flex items-center justify-center gap-2">
+          <span>Proceed to Checkout</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Detail Modal -->
+  <div id="product-modal" class="hidden fixed inset-0 z-50 bg-black/55 backdrop-blur-[2px] flex items-center justify-center p-4 no-print">
+    <div class="bg-ivory w-full max-w-2xl rounded-3xl overflow-hidden shadow-2xl border border-amber-900/10 max-h-[92vh] overflow-y-auto">
+      <div class="relative">
+        <img id="pm-image" src="" alt="" class="w-full h-56 sm:h-72 object-cover" />
+        <button id="close-product-modal" type="button" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 text-espresso hover:bg-white shadow flex items-center justify-center" aria-label="Close product detail">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+        <span id="pm-category" class="absolute bottom-3 left-3 bg-maroon/90 text-white text-xs font-semibold px-3 py-1 rounded-full"></span>
+      </div>
+      <div class="p-6 space-y-4">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <h2 id="pm-title" class="font-display font-bold text-3xl text-maroon leading-tight"></h2>
+            <p id="pm-regional" class="text-xs font-medium text-saffron-dark mt-0.5"></p>
+          </div>
+          <div class="text-right shrink-0">
+            <div id="pm-price" class="text-2xl font-bold text-espresso"></div>
+            <div id="pm-unit" class="text-xs text-earth"></div>
+          </div>
+        </div>
+        <p id="pm-desc" class="text-sm text-espresso/85 leading-relaxed"></p>
+        <div id="pm-highlights" class="flex flex-wrap gap-2"></div>
+        <div id="pm-custom-price-box" class="hidden bg-cream/70 border border-saffron/30 rounded-2xl p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <label for="pm-custom-price-input" class="text-xs font-semibold text-espresso">Choose Bunch Price (Min ₹10)</label>
+            <span class="text-[11px] text-saffron-dark font-medium">Packed fresh to value</span>
+          </div>
+          <div class="flex flex-wrap gap-2" id="pm-price-presets">
+            <button type="button" data-price-preset="10" class="pm-preset-btn px-3 py-1.5 rounded-full text-xs font-semibold border border-amber-900/15 bg-white hover:bg-maroon hover:text-white transition">₹10</button>
+            <button type="button" data-price-preset="20" class="pm-preset-btn px-3 py-1.5 rounded-full text-xs font-semibold border border-amber-900/15 bg-white hover:bg-maroon hover:text-white transition">₹20</button>
+            <button type="button" data-price-preset="30" class="pm-preset-btn px-3 py-1.5 rounded-full text-xs font-semibold border border-amber-900/15 bg-white hover:bg-maroon hover:text-white transition">₹30</button>
+            <button type="button" data-price-preset="50" class="pm-preset-btn px-3 py-1.5 rounded-full text-xs font-semibold border border-amber-900/15 bg-white hover:bg-maroon hover:text-white transition">₹50</button>
+            <button type="button" data-price-preset="100" class="pm-preset-btn px-3 py-1.5 rounded-full text-xs font-semibold border border-amber-900/15 bg-white hover:bg-maroon hover:text-white transition">₹100</button>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-sm font-bold text-maroon">₹</span>
+            <input id="pm-custom-price-input" type="number" min="10" step="1" value="10" class="w-full px-3.5 py-2 rounded-xl border border-amber-900/20 bg-white text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-saffron/40" />
+          </div>
+          <p id="pm-custom-price-error" class="hidden text-xs font-medium text-rose-700">Minimum bunch price is ₹10.</p>
+        </div>
+        <div class="pt-3 border-t border-amber-900/10 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+          <div class="flex items-center justify-between sm:justify-start gap-4 bg-cream px-4 py-2 rounded-full">
+            <button id="pm-qty-dec" type="button" class="w-7 h-7 rounded-full bg-white text-maroon font-bold flex items-center justify-center shadow-sm">&minus;</button>
+            <span id="pm-qty-val" class="font-semibold text-sm w-6 text-center">1</span>
+            <button id="pm-qty-inc" type="button" class="w-7 h-7 rounded-full bg-white text-maroon font-bold flex items-center justify-center shadow-sm">+</button>
+          </div>
+          <button id="pm-add-btn" type="button" class="flex-1 py-3 px-6 rounded-full bg-maroon hover:bg-maroon-light text-white font-semibold text-sm transition inline-flex items-center justify-center gap-2">
+            <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+            <span>Add to Cart</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div id="checkout-modal" class="hidden fixed inset-0 z-50 bg-black/55 backdrop-blur-[2px] flex items-center justify-center p-4 no-print">
+    <div class="bg-ivory w-full max-w-lg rounded-3xl shadow-2xl border border-amber-900/10 max-h-[92vh] overflow-y-auto">
+      <div class="px-6 py-4 border-b border-amber-900/10 bg-white flex items-center justify-between rounded-t-3xl">
+        <h2 class="font-display font-bold text-2xl text-maroon">Complete Your Order</h2>
+        <button id="close-checkout-modal" type="button" class="p-2 rounded-full hover:bg-cream text-espresso">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <form id="checkout-form" class="p-6 space-y-4">
+        <div class="bg-cream/65 rounded-2xl p-3.5 text-xs flex items-center justify-between">
+          <span class="text-earth">Order total (<span id="co-item-count">0</span> items)</span>
+          <strong id="co-total-amount" class="text-base text-maroon">₹0</strong>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-espresso mb-1">Your Full Name *</label>
+            <input id="co-name" required type="text" placeholder="Enter your name" class="w-full px-3.5 py-2.5 rounded-xl border border-amber-900/20 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-saffron/40" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-espresso mb-1">Mobile Number *</label>
+            <input id="co-phone" required type="tel" placeholder="+91 98XXXXXXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-amber-900/20 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-saffron/40" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-espresso mb-1">Delivery Address *</label>
+          <textarea id="co-address" required rows="2" placeholder="Flat / House No., Street, Landmark, Area, PIN" class="w-full px-3.5 py-2.5 rounded-xl border border-amber-900/20 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-saffron/40"></textarea>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-espresso mb-1">Preferred Delivery Slot</label>
+            <select id="co-slot" class="w-full px-3.5 py-2.5 rounded-xl border border-amber-900/20 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-saffron/40">
+              <option>Morning (6:00 AM – 9:00 AM)</option>
+              <option>Afternoon (12:00 PM – 4:00 PM)</option>
+              <option>Evening (5:00 PM – 8:00 PM)</option>
+              <option>Store Pickup</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-espresso mb-1">Payment Method</label>
+            <select id="co-payment" class="w-full px-3.5 py-2.5 rounded-xl border border-amber-900/20 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-saffron/40">
+              <option value="Cash on Delivery">Cash on Delivery</option>
+              <option value="UPI / QR on Delivery">UPI / QR Payment</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="bg-saffron-soft/70 border border-saffron/30 rounded-2xl p-3 text-xs text-espresso/85">
+          <strong>Vendor:</strong> <span id="co-vendor-summary">Vasireddy's Coconuts and Pooja Essentials</span> &bull; UPI: <span id="co-vendor-upi" class="font-semibold">[yourupi@bank]</span>
+        </div>
+
+        <button type="submit" class="w-full py-3 rounded-full bg-maroon hover:bg-maroon-light text-white font-semibold text-sm shadow-md transition">
+          Place Order &amp; Generate Receipt
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Order Confirmation Modal -->
+  <div id="receipt-modal" class="hidden fixed inset-0 z-50 bg-black/55 backdrop-blur-[2px] flex items-center justify-center p-4">
+    <div class="bg-white w-full max-w-lg rounded-3xl shadow-2xl border border-amber-900/10 max-h-[92vh] overflow-y-auto p-6 space-y-5">
+      <div class="text-center">
+        <div class="w-14 h-14 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto mb-3">
+          <i data-lucide="check-circle-2" class="w-8 h-8"></i>
+        </div>
+        <h2 class="font-display font-bold text-3xl text-maroon">Order Confirmed!</h2>
+        <p class="text-xs text-earth mt-1">Order ID: <strong id="rc-order-id" class="text-espresso"></strong></p>
+      </div>
+
+      <div id="rc-body" class="bg-cream/55 rounded-2xl p-4 text-xs sm:text-sm space-y-3 border border-amber-900/10"></div>
+
+      <div class="grid sm:grid-cols-2 gap-2.5 no-print">
+        <button id="rc-copy-btn" type="button" class="inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-full bg-cream hover:bg-amber-200/60 text-maroon font-semibold text-sm transition">
+          <i data-lucide="copy" class="w-4 h-4"></i> Copy Order Summary
+        </button>
+        <button id="rc-whatsapp-btn" type="button" class="inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-full bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm transition">
+          <i data-lucide="message-circle" class="w-4 h-4"></i> Send on WhatsApp
+        </button>
+      </div>
+      <div class="flex gap-2.5 no-print">
+        <button id="rc-print-btn" type="button" class="flex-1 py-2.5 px-4 rounded-full border border-amber-900/20 text-espresso font-semibold text-xs hover:bg-cream transition inline-flex items-center justify-center gap-1.5">
+          <i data-lucide="printer" class="w-4 h-4"></i> Print Receipt
+        </button>
+        <button id="close-receipt-modal" type="button" class="flex-1 py-2.5 px-4 rounded-full bg-maroon text-white font-semibold text-xs hover:bg-maroon-light transition">
+          Done
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Edit Vendor Details Modal -->
+  <div id="vendor-modal" class="hidden fixed inset-0 z-50 bg-black/55 backdrop-blur-[2px] flex items-center justify-center p-4 no-print">
+    <div class="bg-ivory w-full max-w-xl rounded-3xl shadow-2xl border border-amber-900/10 max-h-[92vh] overflow-y-auto">
+      <div class="px-6 py-4 border-b border-amber-900/10 bg-white flex items-center justify-between rounded-t-3xl">
+        <div>
+          <h2 class="font-display font-bold text-2xl text-maroon">Edit Vendor Details</h2>
+          <p class="text-xs text-earth">Changes update immediately across your website, receipts &amp; WhatsApp messages.</p>
+        </div>
+        <button id="close-vendor-modal" type="button" class="p-2 rounded-full hover:bg-cream text-espresso">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <form id="vendor-form" class="p-6 space-y-3.5 text-sm">
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-espresso mb-1">Store Name *</label>
+            <input id="vf-storeName" required type="text" class="w-full px-3.5 py-2 rounded-xl border border-amber-900/20 bg-white focus:outline-none focus:ring-2 focus:ring-saffron/40" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-espresso mb-1">Owner / Proprietor Name *</label>
+            <input id="vf-ownerName" required type="text" class="w-full px-3.5 py-2 rounded-xl border border-amber-900/20 bg-white focus:outline-none focus:ring-2 focus:ring-saffron/40" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-espresso mb-1">Store Tagline</label>
+          <input id="vf-tagline" type="text" class="w-full px-3.5 py-2 rounded-xl border border-amber-900/20 bg-white focus:outline-none focus:ring-2 focus:ring-saffron/40" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-espresso mb-1">Full Shop Address *</label>
+          <textarea id="vf-address" required rows="2" class="w-full px-3.5 py-2 rounded-xl border border-amber-900/20 bg-white focus:outline-none focus:ring-2 focus:ring-saffron/40"></textarea>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-espresso mb-1">Phone Number *</label>
+            <input id="vf-phone" required type="text" class="w-full px-3.5 py-2 rounded-xl border border-amber-900/20 bg-white focus:outline-none focus:ring-2 focus:ring-saffron/40" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-espresso mb-1">WhatsApp Number *</label>
+            <input id="vf-whatsapp" required type="text" class="w-full px-3.5 py-2 rounded-xl border border-amber-900/20 bg-white focus:outline-none focus:ring-2 focus:ring-saffron/40" />
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-espresso mb-1">Email Address</label>
+            <input id="vf-email" type="text" class="w-full px-3.5 py-2 rounded-xl border border-amber-900/20 bg-white focus:outline-none focus:ring-2 focus:ring-saffron/40" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-espresso mb-1">UPI ID</label>
+            <input id="vf-upi" type="text" class="w-full px-3.5 py-2 rounded-xl border border-amber-900/20 bg-white focus:outline-none focus:ring-2 focus:ring-saffron/40" />
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-espresso mb-1">Store Hours</label>
+            <input id="vf-hours" type="text" class="w-full px-3.5 py-2 rounded-xl border border-amber-900/20 bg-white focus:outline-none focus:ring-2 focus:ring-saffron/40" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-espresso mb-1">GSTIN / Reg. No.</label>
+            <input id="vf-gst" type="text" class="w-full px-3.5 py-2 rounded-xl border border-amber-900/20 bg-white focus:outline-none focus:ring-2 focus:ring-saffron/40" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-espresso mb-1">Delivery Area &amp; Note</label>
+          <input id="vf-delivery" type="text" class="w-full px-3.5 py-2 rounded-xl border border-amber-900/20 bg-white focus:outline-none focus:ring-2 focus:ring-saffron/40" />
+        </div>
+        <div class="pt-3 flex items-center justify-end gap-2.5">
+          <button type="button" id="reset-vendor-btn" class="px-4 py-2.5 rounded-full text-xs font-semibold text-earth hover:bg-cream transition">Reset Defaults</button>
+          <button type="submit" class="px-6 py-2.5 rounded-full bg-maroon hover:bg-maroon-light text-white font-semibold text-sm shadow transition">Save Vendor Details</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-24 md:bottom-6 left-1/2 -translate-x-1/2 z-50 bg-espresso text-white text-xs sm:text-sm font-medium px-4 py-2.5 rounded-full shadow-xl flex items-center gap-2 no-print">
+    <i data-lucide="check-circle" class="w-4 h-4 text-amber-300 shrink-0"></i>
+    <span id="toast-message"></span>
+  </div>
+
+  <script>
+    const IMAGES = {
+      hero: "../assets/hero.jpg",
+      coconut: "../assets/coconut.jpg",
+      agarbatti: "../assets/agarbatti.jpg",
+      oil: "../assets/oil.jpg",
+      camphor: "../assets/camphor.jpg",
+      essentials: "../assets/essentials.jpg",
+      paan: "../assets/paan.jpg",
+    };
+
+    const DEFAULT_VENDOR = {
+      storeName: "Vasireddy's Coconuts and Pooja Essentials",
+      ownerName: "[Owner Name]",
+      tagline: "Fresh Coconuts, Agarbatti, Pooja Oils & Sacred Essentials",
+      address: "[Shop No., Street Name, Area, Bengaluru, Karnataka - PIN]",
+      phone: "[+91 XXXXX XXXXX]",
+      whatsapp: "[+91 XXXXX XXXXX]",
+      email: "[vendor@example.com]",
+      hours: "Daily: 6:00 AM – 9:00 PM",
+      delivery: "Same-day delivery in Bengaluru (Free over ₹499)",
+      upi: "[yourupi@bank]",
+      gst: "[Optional Registration Number]",
+    };
+
+    const CATEGORIES = [
+      { id: "all", name: "All Items", image: IMAGES.essentials },
+      { id: "coconuts", name: "Coconuts & Pan Leaves", image: IMAGES.coconut },
+      { id: "agarbatti", name: "Agarbatti & Dhoop", image: IMAGES.agarbatti },
+      { id: "oil", name: "Pooja Oil & Ghee", image: IMAGES.oil },
+      { id: "camphor", name: "Camphor & Wicks", image: IMAGES.camphor },
+      { id: "essentials", name: "Kumkum & Brass", image: IMAGES.essentials },
+    ];
+
+    const PRODUCTS = [
+      {
+        id: "p1",
+        name: "Fresh Whole Pooja Coconut",
+        regional: "Tenginakayi / Nariyal",
+        category: "coconuts",
+        price: 40,
+        unit: "1 piece",
+        image: IMAGES.coconut,
+        bestseller: true,
+        highlights: ["Water-filled & mature", "Daily morning stock", "Ideal for kalash & breaking"],
+        desc: "Hand-picked mature brown coconuts with sweet water and clean husk, selected specifically for daily pooja, kalash sthapana, and temple offerings.",
+      },
+      {
+        id: "p2",
+        name: "Pooja Coconut Pack of 5",
+        regional: "Value Family Bundle",
+        category: "coconuts",
+        price: 185,
+        unit: "5 pieces",
+        image: IMAGES.coconut,
+        bestseller: false,
+        highlights: ["Save ₹15", "Festival & homam ready", "Freshly sorted"],
+        desc: "Five uniform, mature pooja coconuts packed neatly for Friday prayers, Satyanarayana vratam, or family functions.",
+      },
+      {
+        id: "p3",
+        name: "Dry Copra Coconut (Gola)",
+        regional: "Ona Kobbari / Sukha Nariyal",
+        category: "coconuts",
+        price: 95,
+        unit: "200g half-pair",
+        image: IMAGES.coconut,
+        bestseller: false,
+        highlights: ["Sun-dried", "Homam & naivedya grade", "Long shelf life"],
+        desc: "Clean, sun-dried copra coconut halves ideal for homam offerings, festival prasad, and traditional rituals.",
+      },
+      {
+        id: "p4",
+        name: "Mysore Sandalwood Agarbatti",
+        regional: "Chandan Incense Sticks",
+        category: "agarbatti",
+        price: 110,
+        unit: "100g box",
+        image: IMAGES.agarbatti,
+        bestseller: true,
+        highlights: ["Low-smoke bamboo", "45-min burn time", "Pure wood fragrance"],
+        desc: "Hand-rolled sandalwood agarbatti with a soothing, long-lasting temple aroma that uplifts your prayer room without harsh synthetic smoke.",
+      },
+      {
+        id: "p5",
+        name: "Jasmine & Rose Agarbatti Duo",
+        regional: "Mallige & Gulabi Sticks",
+        category: "agarbatti",
+        price: 120,
+        unit: "2 × 60g packs",
+        image: IMAGES.agarbatti,
+        bestseller: true,
+        highlights: ["Floral natural oils", "Combo of 2 scents", "Everyday pooja favorite"],
+        desc: "Dual combo featuring sweet Mysore jasmine and gentle rose incense sticks, perfect for alternating between morning and evening aarti.",
+      },
+      {
+        id: "p6",
+        name: "Pure Guggal & Loban Dhoop Cones",
+        regional: "Sambrani Dhoop Cups",
+        category: "agarbatti",
+        price: 90,
+        unit: "40 cones + holder",
+        image: IMAGES.agarbatti,
+        bestseller: false,
+        highlights: ["Charcoal-free", "Purifying resin aroma", "Free ceramic plate"],
+        desc: "Traditional herbal guggal and loban resin cones that release a rich, grounding fragrance ideal for evening dhoop and home purification.",
+      },
+      {
+        id: "p7",
+        name: "Cold-Pressed Sesame Pooja Oil",
+        regional: "Ellenne / Til Deep Oil",
+        category: "oil",
+        price: 165,
+        unit: "500 ml bottle",
+        image: IMAGES.oil,
+        bestseller: true,
+        highlights: ["Steady bright flame", "Minimal soot", "Cold-pressed purity"],
+        desc: "Pure golden sesame oil crafted for earthen and brass diyas. Burns evenly with a steady, auspicious flame and clean aroma.",
+      },
+      {
+        id: "p8",
+        name: "Panchadeep 5-Oil Pooja Blend",
+        regional: "Traditional Deepam Oil",
+        category: "oil",
+        price: 295,
+        unit: "1 Litre bottle",
+        image: IMAGES.oil,
+        bestseller: true,
+        highlights: ["5 sacred oils", "Sesame, castor, neem, mahua & ghee", "Economical 1L pack"],
+        desc: "A classic blend of five sacred lamp oils formulated for daily morning and evening deepam lighting with long-lasting radiance.",
+      },
+      {
+        id: "p9",
+        name: "Pure Cow Ghee for Diya",
+        regional: "Pooja Tuppa / Desi Ghee",
+        category: "oil",
+        price: 210,
+        unit: "200 ml jar",
+        image: IMAGES.oil,
+        bestseller: false,
+        highlights: ["Aromatic cow ghee", "Festive & aarti use", "Zero paraffin"],
+        desc: "Rich, fragrant cow ghee exclusively packed for lighting auspicious akhand diyas, aarti lamps, and performing homam rituals.",
+      },
+      {
+        id: "p10",
+        name: "Pure Bhimseni Camphor",
+        regional: "Pachai Karpooram / Kapoor",
+        category: "camphor",
+        price: 150,
+        unit: "100g jar",
+        image: IMAGES.camphor,
+        bestseller: true,
+        highlights: ["100% pine-derived", "Zero black residue", "Cooling natural scent"],
+        desc: "Premium crystalline Bhimseni camphor flakes that burn cleanly without leaving soot or ash behind, ideal for aarti and peaceful ambience.",
+      },
+      {
+        id: "p11",
+        name: "Round Aarti Camphor Tablets",
+        regional: "Karpoora Bille",
+        category: "camphor",
+        price: 75,
+        unit: "50g pack",
+        image: IMAGES.camphor,
+        bestseller: true,
+        highlights: ["Quick lighting", "Uniform tablets", "Airtight pouch"],
+        desc: "Convenient ready-to-light round camphor tablets that ignite instantly for crisp daily mangala aarti.",
+      },
+      {
+        id: "p12",
+        name: "Hand-Rolled Cotton Wicks",
+        regional: "Hatti Batti / Rui Batti",
+        category: "camphor",
+        price: 45,
+        unit: "100 pcs (Long & Round)",
+        image: IMAGES.camphor,
+        bestseller: false,
+        highlights: ["Pure unbleached cotton", "Mix of round & long wicks", "No flickering"],
+        desc: "Soft, tightly rolled pure cotton wicks that absorb oil evenly for a steady, serene lamp flame.",
+      },
+      {
+        id: "p13",
+        name: "Kumkum & Haldi Pooja Set",
+        regional: "Arishina-Kumkuma Combo",
+        category: "essentials",
+        price: 85,
+        unit: "2 × 100g jars",
+        image: IMAGES.essentials,
+        bestseller: true,
+        highlights: ["Skin-safe herbal", "Vibrant traditional hues", "Zero harsh dyes"],
+        desc: "Auspicious vermilion kumkum and aromatic golden turmeric powder made from pure botanical ingredients for daily tilak and offerings.",
+      },
+      {
+        id: "p14",
+        name: "Sandalwood Chandan Powder",
+        regional: "Shree Gandha Powder",
+        category: "essentials",
+        price: 130,
+        unit: "50g container",
+        image: IMAGES.essentials,
+        bestseller: false,
+        highlights: ["Cooling paste base", "Authentic wood scent", "Ideal for abhishekam"],
+        desc: "Finely milled aromatic sandalwood powder that mixes easily with rose water or plain water for tilak and idol abhishekam.",
+      },
+      {
+        id: "p15",
+        name: "Brass Pooja Bell (Ghanta)",
+        regional: "Traditional Hand Bell",
+        category: "essentials",
+        price: 280,
+        unit: "1 piece (5 inch)",
+        image: IMAGES.essentials,
+        bestseller: false,
+        highlights: ["Solid polished brass", "Clear resonant tone", "Heirloom finish"],
+        desc: "Handcrafted solid brass prayer bell producing a pure, resonant temple chime that marks the beginning of daily aarti.",
+      },
+      {
+        id: "p16",
+        name: "Akshata Rice, Betel Nut & Janeu",
+        regional: "Ritual Essentials Pouch",
+        category: "essentials",
+        price: 65,
+        unit: "Combo pouch",
+        image: IMAGES.essentials,
+        bestseller: false,
+        highlights: ["Turmeric-coated rice", "Whole supari included", "Ready for sankalpa"],
+        desc: "Handy ritual essentials kit containing unbroken turmeric akshata rice, whole betel nuts (supari), and sacred cotton thread.",
+      },
+      {
+        id: "p17",
+        name: "Fresh Pan Leaves Bundle",
+        regional: "Veedelaya / Betel Leaves Bundle",
+        category: "coconuts",
+        price: 40,
+        unit: "1 full bundle",
+        image: IMAGES.paan,
+        bestseller: true,
+        highlights: ["Full fresh bundle", "Pooja & kalash grade", "Hand-selected glossy leaves"],
+        desc: "A full, neatly tied bundle of fresh green betel (pan) leaves sourced daily for pooja offerings, kalash decoration, thamboolam, and auspicious ceremonies.",
+      },
+      {
+        id: "p18",
+        name: "Pan Leaves Bunch (Custom Price)",
+        regional: "Veedelaya / Betel Leaves Bunch",
+        category: "coconuts",
+        price: 10,
+        minPrice: 10,
+        customPrice: true,
+        unit: "From ₹10 (Choose your price)",
+        image: IMAGES.paan,
+        bestseller: true,
+        highlights: ["Minimum ₹10", "Pick any desired amount", "Fresh for daily pooja"],
+        desc: "Fresh green betel (pan) leaves packed according to your desired budget for daily pooja and thamboolam. Minimum bunch starts from ₹10 — choose a preset or enter any custom amount.",
+      },
+    ];
+
+    const POOJA_KITS = [
+      {
+        id: "kit-daily",
+        name: "Daily Morning Pooja Kit",
+        price: 399,
+        mrp: 455,
+        badge: "Most Popular",
+        image: IMAGES.essentials,
+        items: [
+          "1 Fresh Whole Pooja Coconut",
+          "Mysore Sandalwood Agarbatti (100g)",
+          "Cold-Pressed Sesame Oil (500ml)",
+          "Round Camphor Tablets (50g)",
+          "Hand-Rolled Cotton Wicks (100 pcs)",
+          "Kumkum & Haldi Mini Pack",
+        ],
+      },
+      {
+        id: "kit-friday",
+        name: "Friday Lakshmi Pooja Combo",
+        price: 549,
+        mrp: 630,
+        badge: "Save ₹81",
+        image: IMAGES.oil,
+        items: [
+          "2 Fresh Whole Pooja Coconuts",
+          "Panchadeep 5-Oil Blend (1L)",
+          "Pure Bhimseni Camphor (50g)",
+          "Jasmine & Rose Agarbatti Duo",
+          "Kumkum & Haldi Set (2 × 100g)",
+          "Pure Guggal Dhoop Cones",
+        ],
+      },
+      {
+        id: "kit-festival",
+        name: "Grand Festival & Homam Box",
+        price: 899,
+        mrp: 1050,
+        badge: "Complete Box",
+        image: IMAGES.hero,
+        items: [
+          "5 Fresh Whole Pooja Coconuts",
+          "Dry Copra Coconut Half-Pair",
+          "Panchadeep Oil (1L) + Cow Ghee (200ml)",
+          "Pure Bhimseni Camphor (100g)",
+          "Sandalwood Agarbatti + Dhoop Cones",
+          "Chandan, Kumkum, Haldi & Akshata Set",
+        ],
+      },
+    ];
+
+    const STORAGE_KEYS = {
+      vendor: "pooja_store_vendor_v1",
+      cart: "pooja_store_cart_v1",
+      wishlist: "pooja_store_wishlist_v1",
+      orders: "pooja_store_orders_v1",
+    };
+
+    const state = {
+      view: "home",
+      selectedCategory: "all",
+      searchQuery: "",
+      sortBy: "featured",
+      showWishlistOnly: false,
+      giftWrap: false,
+      vendor: { ...DEFAULT_VENDOR },
+      cart: {}, // { itemId: qty }
+      wishlist: [],
+      orders: [],
+      activeProductId: null,
+      activeProductQty: 1,
+      activeCustomPrice: 10,
+      lastReceiptOrder: null,
+    };
+
+    function safeLoad(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function safeSave(key, value) {
+      try {
+        localStorage.setItem(key, JSON.stringify(value));
+      } catch (e) {
+        // Ignore storage restrictions
+      }
+    }
+
+    function loadPersistedState() {
+      const savedVendor = safeLoad(STORAGE_KEYS.vendor, null);
+      if (savedVendor && typeof savedVendor === "object") {
+        state.vendor = { ...DEFAULT_VENDOR, ...savedVendor };
+      }
+      const savedCart = safeLoad(STORAGE_KEYS.cart, {});
+      if (savedCart && typeof savedCart === "object") state.cart = savedCart;
+      const savedWishlist = safeLoad(STORAGE_KEYS.wishlist, []);
+      if (Array.isArray(savedWishlist)) state.wishlist = savedWishlist;
+      const savedOrders = safeLoad(STORAGE_KEYS.orders, []);
+      if (Array.isArray(savedOrders)) state.orders = savedOrders;
+    }
+
+    function getAllCatalogItems() {
+      const kitItems = POOJA_KITS.map((k) => ({
+        id: k.id,
+        name: k.name,
+        regional: "Combo Pooja Kit",
+        category: "kits",
+        price: k.price,
+        unit: "Complete box",
+        image: k.image,
+        isKit: true,
+        items: k.items,
+      }));
+      return [...PRODUCTS, ...kitItems];
+    }
+
+    function findItemById(id) {
+      if (typeof id === "string" && id.includes("__")) {
+        const [baseId, priceStr] = id.split("__");
+        const base = getAllCatalogItems().find((i) => i.id === baseId);
+        const customAmt = Math.max(base?.minPrice || 10, Math.round(Number(priceStr) || 0));
+        if (base && base.customPrice) {
+          return {
+            ...base,
+            id,
+            baseId,
+            name: `${base.name.replace(" (Custom Price)", "")} (₹${customAmt})`,
+            price: customAmt,
+            unit: `Custom pooja bunch`,
+          };
+        }
+      }
+      return getAllCatalogItems().find((i) => i.id === id);
+    }
+
+    function formatINR(num) {
+      return "₹" + Number(num || 0).toLocaleString("en-IN");
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      const msgEl = document.getElementById("toast-message");
+      msgEl.textContent = msg;
+      el.classList.remove("hidden");
+      el.classList.add("toast-enter");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.add("hidden");
+        el.classList.remove("toast-enter");
+      }, 2600);
+    }
+
+    function copyText(text, label = "Copied to clipboard") {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(
+          () => showToast(label),
+          () => fallbackCopy(text, label)
+        );
+      } else {
+        fallbackCopy(text, label);
+      }
+    }
+
+    function fallbackCopy(text, label) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast(label);
+      } catch (e) {
+        showToast("Please copy manually: " + text);
+      }
+      document.body.removeChild(ta);
+    }
+
+    function sanitizePhoneForLink(raw) {
+      const digits = String(raw || "").replace(/\D/g, "");
+      return digits.length >= 10 ? digits : "";
+    }
+
+    function openWhatsAppWithText(message) {
+      const digits = sanitizePhoneForLink(state.vendor.whatsapp || state.vendor.phone);
+      const encoded = encodeURIComponent(message);
+      if (digits) {
+        window.open(`https://wa.me/${digits}?text=${encoded}`, "_blank", "noopener");
+      } else {
+        copyText(message, "Message copied! Add your WhatsApp number in Vendor Details.");
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function renderVendorInfo() {
+      const v = state.vendor;
+      const set = (id, val) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = val;
+      };
+      set("header-store-name", v.storeName);
+      set("header-store-tagline", v.tagline);
+      set("top-hours-banner", v.hours);
+      set("top-delivery-banner", v.delivery);
+      set("hero-vendor-name", v.storeName);
+      set("hero-owner-name", v.ownerName);
+      set("hero-phone", v.phone);
+      set("hero-address", v.address);
+      set("cta-owner-name", v.ownerName);
+      set("cta-phone", v.phone);
+      set("cta-address", v.address);
+      set("v-store-name", v.storeName);
+      set("v-tagline", v.tagline);
+      set("v-owner-name", v.ownerName);
+      set("v-phone", v.phone);
+      set("v-address", v.address);
+      set("v-whatsapp", v.whatsapp);
+      set("v-email", v.email);
+      set("v-hours", v.hours);
+      set("v-delivery", v.delivery);
+      set("v-upi", v.upi);
+      set("v-gst", v.gst);
+      set("footer-store-name", v.storeName);
+      set("footer-tagline", v.tagline);
+      set("footer-owner", v.ownerName);
+      set("footer-phone", v.phone);
+      set("footer-address", v.address);
+      set("footer-hours", v.hours);
+      set("footer-upi", v.upi);
+      set("co-vendor-summary", `${v.storeName} (${v.ownerName})`);
+      set("co-vendor-upi", v.upi);
+      document.title = `${v.storeName} — Pooja Samagri Store`;
+    }
+
+    function openVendorEditor() {
+      const v = state.vendor;
+      document.getElementById("vf-storeName").value = v.storeName;
+      document.getElementById("vf-ownerName").value = v.ownerName;
+      document.getElementById("vf-tagline").value = v.tagline;
+      document.getElementById("vf-address").value = v.address;
+      document.getElementById("vf-phone").value = v.phone;
+      document.getElementById("vf-whatsapp").value = v.whatsapp;
+      document.getElementById("vf-email").value = v.email;
+      document.getElementById("vf-upi").value = v.upi;
+      document.getElementById("vf-hours").value = v.hours;
+      document.getElementById("vf-gst").value = v.gst;
+      document.getElementById("vf-delivery").value = v.delivery;
+      document.getElementById("vendor-modal").classList.remove("hidden");
+    }
+
+    function switchView(viewName) {
+      state.view = viewName;
+      document.querySelectorAll(".view-section").forEach((sec) => {
+        sec.classList.toggle("hidden", sec.id !== `view-${viewName}`);
+      });
+      document.querySelectorAll(".nav-link").forEach((btn) => {
+        const active = btn.dataset.nav === viewName;
+        btn.classList.toggle("bg-cream", active);
+        btn.classList.toggle("text-maroon", active);
+        btn.classList.toggle("font-semibold", active);
+      });
+      document.querySelectorAll(".mobile-nav-btn").forEach((btn) => {
+        const active = btn.dataset.nav === viewName;
+        btn.classList.toggle("text-maroon", active);
+        btn.classList.toggle("bg-saffron-soft/70", active);
+      });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (viewName === "shop") renderProducts();
+      if (viewName === "orders") renderOrders();
+      lucide.createIcons();
+    }
+
+    function createProductCardHTML(p) {
+      const qty = state.cart[p.id] || 0;
+      const isWished = state.wishlist.includes(p.id);
+      return `
+        <article class="bg-white rounded-2xl border border-amber-900/10 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col group">
+          <div class="relative aspect-[4/3] bg-cream overflow-hidden cursor-pointer" data-open-product="${p.id}">
+            <img src="${p.image}" alt="${escapeHtml(p.name)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" loading="lazy" />
+            ${p.bestseller ? `<span class="absolute top-2.5 left-2.5 bg-maroon text-amber-100 text-[10px] font-semibold px-2.5 py-0.5 rounded-full">Bestseller</span>` : ""}
+            <button type="button" data-toggle-wish="${p.id}" aria-label="Save ${escapeHtml(p.name)}" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white/90 hover:bg-white shadow flex items-center justify-center transition ${isWished ? "text-rose-600" : "text-earth"}">
+              <i data-lucide="heart" class="w-4 h-4 ${isWished ? "fill-rose-600" : ""}"></i>
+            </button>
+          </div>
+          <div class="p-3.5 sm:p-4 flex-1 flex flex-col">
+            <p class="text-[11px] font-medium text-saffron-dark truncate">${escapeHtml(p.regional)}</p>
+            <h3 class="font-semibold text-sm sm:text-[15px] text-espresso leading-snug mt-0.5 line-clamp-2 cursor-pointer hover:text-maroon" data-open-product="${p.id}">${escapeHtml(p.name)}</h3>
+            <p class="text-xs text-earth mt-1">${escapeHtml(p.unit)}</p>
+            <div class="mt-auto pt-3 flex items-center justify-between gap-2">
+              <span class="font-bold text-base sm:text-lg text-maroon">${p.customPrice ? `From ${formatINR(p.minPrice || p.price)}` : formatINR(p.price)}</span>
+              ${
+                p.customPrice
+                  ? `<button type="button" data-open-product="${p.id}" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-saffron-soft hover:bg-maroon text-maroon hover:text-white font-semibold text-xs transition">
+                      <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i> Choose ₹
+                    </button>`
+                  : qty === 0
+                  ? `<button type="button" data-add-cart="${p.id}" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-saffron-soft hover:bg-maroon text-maroon hover:text-white font-semibold text-xs transition">
+                      <i data-lucide="plus" class="w-3.5 h-3.5"></i> Add
+                    </button>`
+                  : `<div class="inline-flex items-center gap-1.5 bg-maroon text-white rounded-full px-1.5 py-1">
+                      <button type="button" data-cart-dec="${p.id}" class="w-5 h-5 rounded-full hover:bg-white/20 flex items-center justify-center text-sm font-bold">&minus;</button>
+                      <span class="text-xs font-semibold min-w-[16px] text-center">${qty}</span>
+                      <button type="button" data-cart-inc="${p.id}" class="w-5 h-5 rounded-full hover:bg-white/20 flex items-center justify-center text-sm font-bold">+</button>
+                    </div>`
+              }
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderHomeSections() {
+      const catGrid = document.getElementById("home-categories-grid");
+      const homeCats = CATEGORIES.filter((c) => c.id !== "all");
+      catGrid.innerHTML = homeCats
+        .map(
+          (c) => `
+          <button type="button" data-select-cat="${c.id}" class="bg-white rounded-2xl border border-amber-900/10 overflow-hidden shadow-sm hover:shadow-md hover:border-saffron/50 transition text-left group">
+            <div class="aspect-[4/3] overflow-hidden bg-cream">
+              <img src="${c.image}" alt="${escapeHtml(c.name)}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+            </div>
+            <div class="p-3 flex items-center justify-between gap-2">
+              <span class="font-semibold text-xs sm:text-sm text-espresso leading-tight">${escapeHtml(c.name)}</span>
+              <i data-lucide="chevron-right" class="w-4 h-4 text-saffron shrink-0"></i>
+            </div>
+          </button>
+        `
+        )
+        .join("");
+
+      const bestsellers = PRODUCTS.filter((p) => p.bestseller).slice(0, 10);
+      document.getElementById("home-bestsellers-grid").innerHTML = bestsellers
+        .map(createProductCardHTML)
+        .join("");
+    }
+
+    function renderCategoryPills() {
+      const container = document.getElementById("category-pills");
+      container.innerHTML = CATEGORIES.map((c) => {
+        const active = !state.showWishlistOnly && state.selectedCategory === c.id;
+        return `
+          <button type="button" data-pill-cat="${c.id}" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition border ${
+            active
+              ? "bg-maroon text-white border-maroon shadow-sm"
+              : "bg-white text-espresso/80 border-amber-900/15 hover:bg-cream"
+          }">
+            ${escapeHtml(c.name)}
+          </button>
+        `;
+      }).join("") + `
+        <button type="button" id="pill-wishlist" class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition border inline-flex items-center gap-1.5 ${
+          state.showWishlistOnly
+            ? "bg-rose-700 text-white border-rose-700 shadow-sm"
+            : "bg-white text-espresso/80 border-amber-900/15 hover:bg-cream"
+        }">
+          <i data-lucide="heart" class="w-3.5 h-3.5"></i> Saved (${state.wishlist.length})
+        </button>
+      `;
+    }
+
+    function renderProducts() {
+      renderCategoryPills();
+      let list = [...PRODUCTS];
+
+      if (state.showWishlistOnly) {
+        list = list.filter((p) => state.wishlist.includes(p.id));
+      } else if (state.selectedCategory !== "all") {
+        list = list.filter((p) => p.category === state.selectedCategory);
+      }
+
+      const q = state.searchQuery.trim().toLowerCase();
+      if (q) {
+        list = list.filter(
+          (p) =>
+            p.name.toLowerCase().includes(q) ||
+            p.regional.toLowerCase().includes(q) ||
+            p.desc.toLowerCase().includes(q) ||
+            p.category.toLowerCase().includes(q)
+        );
+      }
+
+      if (state.sortBy === "price-asc") list.sort((a, b) => a.price - b.price);
+      if (state.sortBy === "price-desc") list.sort((a, b) => b.price - a.price);
+      if (state.sortBy === "name-asc") list.sort((a, b) => a.name.localeCompare(b.name));
+
+      const grid = document.getElementById("products-grid");
+      const empty = document.getElementById("empty-products-state");
+      const countEl = document.getElementById("results-count");
+      const resetBtn = document.getElementById("reset-filters-btn");
+
+      countEl.textContent = `Showing ${list.length} ${list.length === 1 ? "item" : "items"}${state.showWishlistOnly ? " in Saved" : ""}`;
+      resetBtn.classList.toggle("hidden", !(q || state.selectedCategory !== "all" || state.showWishlistOnly));
+
+      if (list.length === 0) {
+        grid.innerHTML = "";
+        empty.classList.remove("hidden");
+      } else {
+        empty.classList.add("hidden");
+        grid.innerHTML = list.map(createProductCardHTML).join("");
+      }
+      lucide.createIcons();
+    }
+
+    function renderKits() {
+      const container = document.getElementById("kits-grid");
+      container.innerHTML = POOJA_KITS.map((k) => {
+        const qty = state.cart[k.id] || 0;
+        const savings = k.mrp - k.price;
+        return `
+          <div class="bg-white rounded-3xl border border-amber-900/10 overflow-hidden shadow-sm hover:shadow-lg transition flex flex-col">
+            <div class="relative aspect-[4/3] bg-cream overflow-hidden">
+              <img src="${k.image}" alt="${escapeHtml(k.name)}" class="w-full h-full object-cover" />
+              <span class="absolute top-3 left-3 bg-saffron text-white text-xs font-bold px-3 py-1 rounded-full shadow">${escapeHtml(k.badge)}</span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <h2 class="font-display font-bold text-2xl text-maroon">${escapeHtml(k.name)}</h2>
+              <div class="flex items-baseline gap-2 mt-1">
+                <span class="text-2xl font-bold text-espresso">${formatINR(k.price)}</span>
+                <span class="text-sm text-earth line-through">${formatINR(k.mrp)}</span>
+                <span class="text-xs font-semibold text-emerald-700">Save ${formatINR(savings)}</span>
+              </div>
+              <ul class="mt-4 space-y-2 text-xs sm:text-sm text-espresso/85 flex-1">
+                ${k.items
+                  .map(
+                    (it) => `<li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-saffron shrink-0 mt-0.5"></i><span>${escapeHtml(it)}</span></li>`
+                  )
+                  .join("")}
+              </ul>
+              <div class="mt-6">
+                ${
+                  qty === 0
+                    ? `<button type="button" data-add-cart="${k.id}" class="w-full py-3 rounded-full bg-maroon hover:bg-maroon-light text-white font-semibold text-sm transition inline-flex items-center justify-center gap-2">
+                        <i data-lucide="shopping-bag" class="w-4 h-4"></i> Add Kit to Cart
+                      </button>`
+                    : `<div class="flex items-center justify-between bg-maroon text-white rounded-full px-4 py-2">
+                        <button type="button" data-cart-dec="${k.id}" class="w-7 h-7 rounded-full hover:bg-white/20 font-bold text-base">&minus;</button>
+                        <span class="text-sm font-semibold">${qty} in cart</span>
+                        <button type="button" data-cart-inc="${k.id}" class="w-7 h-7 rounded-full hover:bg-white/20 font-bold text-base">+</button>
+                      </div>`
+                }
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function getCartSummary() {
+      const entries = Object.entries(state.cart)
+        .filter(([, q]) => q > 0)
+        .map(([id, qty]) => {
+          const item = findItemById(id);
+          return item ? { item, qty, lineTotal: item.price * qty } : null;
+        })
+        .filter(Boolean);
+      const itemCount = entries.reduce((sum, e) => sum + e.qty, 0);
+      const subtotal = entries.reduce((sum, e) => sum + e.lineTotal, 0);
+      const delivery = subtotal === 0 || subtotal >= 499 ? 0 : 40;
+      const wrapFee = subtotal > 0 && state.giftWrap ? 25 : 0;
+      const total = subtotal + delivery + wrapFee;
+      return { entries, itemCount, subtotal, delivery, wrapFee, total };
+    }
+
+    function renderBadgesAndCart() {
+      const summary = getCartSummary();
+      document.getElementById("cart-badge").textContent = summary.itemCount;
+      const mobBadge = document.getElementById("mobile-cart-badge");
+      mobBadge.textContent = summary.itemCount;
+      mobBadge.classList.toggle("hidden", summary.itemCount === 0);
+
+      const wishBadge = document.getElementById("wishlist-badge");
+      wishBadge.textContent = state.wishlist.length;
+      wishBadge.classList.toggle("hidden", state.wishlist.length === 0);
+
+      const ordCount = document.getElementById("nav-orders-count");
+      ordCount.textContent = state.orders.length;
+      ordCount.classList.toggle("hidden", state.orders.length === 0);
+
+      const container = document.getElementById("cart-items-container");
+      const footer = document.getElementById("cart-footer");
+
+      if (summary.entries.length === 0) {
+        footer.classList.add("hidden");
+        container.innerHTML = `
+          <div class="h-full flex flex-col items-center justify-center text-center py-12">
+            <div class="w-16 h-16 rounded-full bg-cream text-saffron flex items-center justify-center mb-3">
+              <i data-lucide="shopping-basket" class="w-8 h-8"></i>
+            </div>
+            <h3 class="font-display font-bold text-2xl text-maroon">Your cart is empty</h3>
+            <p class="text-xs text-earth mt-1 max-w-[240px]">Add fresh coconuts, agarbatti, pooja oil, camphor, or a ready-made pooja kit.</p>
+            <button type="button" id="empty-cart-shop-btn" class="mt-5 px-5 py-2.5 rounded-full bg-maroon text-white text-sm font-semibold hover:bg-maroon-light transition">Browse Pooja Items</button>
+          </div>
+        `;
+      } else {
+        footer.classList.remove("hidden");
+        container.innerHTML = summary.entries
+          .map(
+            ({ item, qty, lineTotal }) => `
+            <div class="bg-white rounded-2xl p-3 border border-amber-900/10 flex items-center gap-3">
+              <img src="${item.image}" alt="${escapeHtml(item.name)}" class="w-16 h-16 rounded-xl object-cover shrink-0 bg-cream" />
+              <div class="flex-1 min-w-0">
+                <h4 class="font-semibold text-sm text-espresso truncate">${escapeHtml(item.name)}</h4>
+                <p class="text-xs text-earth">${formatINR(item.price)} &bull; ${escapeHtml(item.unit)}</p>
+                <div class="mt-2 flex items-center justify-between">
+                  <div class="inline-flex items-center gap-2 bg-cream rounded-full px-2 py-0.5">
+                    <button type="button" data-cart-dec="${item.id}" class="w-5 h-5 rounded-full hover:bg-white text-maroon font-bold text-sm flex items-center justify-center">&minus;</button>
+                    <span class="text-xs font-semibold min-w-[16px] text-center">${qty}</span>
+                    <button type="button" data-cart-inc="${item.id}" class="w-5 h-5 rounded-full hover:bg-white text-maroon font-bold text-sm flex items-center justify-center">+</button>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-bold text-sm text-maroon">${formatINR(lineTotal)}</span>
+                    <button type="button" data-cart-remove="${item.id}" class="text-earth hover:text-rose-700 p-1" aria-label="Remove item">
+                      <i data-lucide="trash-2" class="w-4 h-4"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          `
+          )
+          .join("");
+
+        document.getElementById("cart-subtotal").textContent = formatINR(summary.subtotal);
+        document.getElementById("cart-delivery").textContent = summary.delivery === 0 ? "FREE" : formatINR(summary.delivery);
+        document.getElementById("free-delivery-note").textContent =
+          summary.delivery === 0 ? "(Unlocked!)" : `(Add ${formatINR(499 - summary.subtotal)} for free)`;
+        document.getElementById("gift-wrap-row").classList.toggle("hidden", !state.giftWrap);
+        document.getElementById("cart-total").textContent = formatINR(summary.total);
+      }
+      lucide.createIcons();
+    }
+
+    function updateAllUI() {
+      renderVendorInfo();
+      renderHomeSections();
+      renderKits();
+      if (state.view === "shop") renderProducts();
+      if (state.view === "orders") renderOrders();
+      renderBadgesAndCart();
+      lucide.createIcons();
+    }
+
+    function addToCart(id, amount = 1) {
+      const item = findItemById(id);
+      if (!item) return;
+      state.cart[id] = (state.cart[id] || 0) + amount;
+      safeSave(STORAGE_KEYS.cart, state.cart);
+      showToast(`Added ${item.name} to cart`);
+      updateAllUI();
+    }
+
+    function changeCartQty(id, delta) {
+      const next = (state.cart[id] || 0) + delta;
+      if (next <= 0) {
+        delete state.cart[id];
+      } else {
+        state.cart[id] = next;
+      }
+      safeSave(STORAGE_KEYS.cart, state.cart);
+      updateAllUI();
+    }
+
+    function toggleWishlist(id) {
+      const idx = state.wishlist.indexOf(id);
+      if (idx >= 0) {
+        state.wishlist.splice(idx, 1);
+        showToast("Removed from saved items");
+      } else {
+        state.wishlist.push(id);
+        showToast("Saved to favorites");
+      }
+      safeSave(STORAGE_KEYS.wishlist, state.wishlist);
+      updateAllUI();
+    }
+
+    function openProductModal(id) {
+      const p = PRODUCTS.find((x) => x.id === id);
+      if (!p) return;
+      state.activeProductId = id;
+      state.activeProductQty = 1;
+      state.activeCustomPrice = p.minPrice || p.price;
+      document.getElementById("pm-image").src = p.image;
+      document.getElementById("pm-image").alt = p.name;
+      const cat = CATEGORIES.find((c) => c.id === p.category);
+      document.getElementById("pm-category").textContent = cat ? cat.name : p.category;
+      document.getElementById("pm-title").textContent = p.name;
+      document.getElementById("pm-regional").textContent = p.regional;
+      document.getElementById("pm-price").textContent = p.customPrice ? `From ${formatINR(p.minPrice || 10)}` : formatINR(p.price);
+      document.getElementById("pm-unit").textContent = p.unit;
+      document.getElementById("pm-desc").textContent = p.desc;
+      document.getElementById("pm-qty-val").textContent = "1";
+      const customBox = document.getElementById("pm-custom-price-box");
+      const customInput = document.getElementById("pm-custom-price-input");
+      const customErr = document.getElementById("pm-custom-price-error");
+      customBox.classList.toggle("hidden", !p.customPrice);
+      customErr.classList.add("hidden");
+      if (p.customPrice) {
+        customInput.min = String(p.minPrice || 10);
+        customInput.value = String(p.minPrice || 10);
+        updateCustomPricePresets(p.minPrice || 10);
+      }
+      syncProductModalAddLabel();
+      document.getElementById("pm-highlights").innerHTML = p.highlights
+        .map(
+          (h) => `<span class="inline-flex items-center gap-1 text-xs font-medium bg-saffron-soft text-maroon px-3 py-1 rounded-full"><i data-lucide="check" class="w-3.5 h-3.5 text-saffron-dark"></i>${escapeHtml(h)}</span>`
+        )
+        .join("");
+      document.getElementById("product-modal").classList.remove("hidden");
+      lucide.createIcons();
+    }
+
+    function formatOrderSummaryText(order) {
+      const lines = [
+        `*${state.vendor.storeName} — New Pooja Order*`,
+        `Order ID: ${order.id}`,
+        `Date: ${order.date}`,
+        `Customer: ${order.customer.name} (${order.customer.phone})`,
+        `Address: ${order.customer.address}`,
+        `Slot: ${order.customer.slot}`,
+        `Payment: ${order.customer.payment}`,
+        ``,
+        `Items:`,
+        ...order.items.map((i) => `- ${i.name} × ${i.qty} = ${formatINR(i.price * i.qty)}`),
+      ];
+      if (order.giftWrap) lines.push(`- Festive Gift Wrap = ₹25`);
+      lines.push(
+        `Delivery: ${order.delivery === 0 ? "FREE" : formatINR(order.delivery)}`,
+        `*Total Payable: ${formatINR(order.total)}*`,
+        ``,
+        `Vendor: ${state.vendor.ownerName} | ${state.vendor.phone}`,
+        `UPI ID: ${state.vendor.upi}`
+      );
+      return lines.join("\n");
+    }
+
+    function showReceiptModal(order) {
+      state.lastReceiptOrder = order;
+      document.getElementById("rc-order-id").textContent = order.id;
+      document.getElementById("rc-body").innerHTML = `
+        <div class="flex justify-between gap-2 pb-2 border-b border-amber-900/10">
+          <div>
+            <p class="font-semibold text-maroon">${escapeHtml(state.vendor.storeName)}</p>
+            <p class="text-xs text-earth">Owner: ${escapeHtml(state.vendor.ownerName)}</p>
+            <p class="text-xs text-earth">${escapeHtml(state.vendor.phone)}</p>
+          </div>
+          <div class="text-right text-xs text-earth">
+            <p>${escapeHtml(order.date)}</p>
+            <p class="font-medium text-espresso mt-0.5">${escapeHtml(order.customer.payment)}</p>
+          </div>
+        </div>
+        <div class="text-xs space-y-0.5">
+          <p><strong>Deliver to:</strong> ${escapeHtml(order.customer.name)} (${escapeHtml(order.customer.phone)})</p>
+          <p class="text-earth">${escapeHtml(order.customer.address)}</p>
+          <p><strong>Slot:</strong> ${escapeHtml(order.customer.slot)}</p>
+        </div>
+        <div class="pt-2 border-t border-amber-900/10 space-y-1.5">
+          ${order.items
+            .map(
+              (i) => `<div class="flex justify-between"><span>${escapeHtml(i.name)} × ${i.qty}</span><span class="font-medium">${formatINR(i.price * i.qty)}</span></div>`
+            )
+            .join("")}
+          ${order.giftWrap ? `<div class="flex justify-between text-earth"><span>Festive Gift Wrap</span><span>₹25</span></div>` : ""}
+          <div class="flex justify-between text-earth"><span>Delivery Fee</span><span>${order.delivery === 0 ? "FREE" : formatINR(order.delivery)}</span></div>
+          <div class="flex justify-between font-bold text-base text-maroon pt-2 border-t border-amber-900/10"><span>Total Payable</span><span>${formatINR(order.total)}</span></div>
+        </div>
+      `;
+      document.getElementById("receipt-modal").classList.remove("hidden");
+      lucide.createIcons();
+    }
+
+    function renderOrders() {
+      const list = document.getElementById("orders-list");
+      if (state.orders.length === 0) {
+        list.innerHTML = `
+          <div class="bg-cream/60 rounded-3xl border border-amber-900/10 p-12 text-center">
+            <i data-lucide="package-open" class="w-10 h-10 text-earth/60 mx-auto mb-3"></i>
+            <h3 class="font-display font-bold text-2xl text-maroon">No orders placed yet</h3>
+            <p class="text-sm text-earth mt-1">Once you complete checkout, your printable receipts and order history will appear here.</p>
+            <button type="button" data-nav="shop" class="mt-4 px-5 py-2.5 rounded-full bg-maroon text-white text-sm font-semibold hover:bg-maroon-light transition">Start Shopping</button>
+          </div>
+        `;
+        return;
+      }
+
+      list.innerHTML = state.orders
+        .map(
+          (o) => `
+          <div class="bg-white rounded-2xl border border-amber-900/10 p-5 shadow-sm space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-amber-900/10">
+              <div>
+                <span class="text-xs font-semibold text-saffron-dark uppercase">${escapeHtml(o.id)}</span>
+                <p class="text-xs text-earth">${escapeHtml(o.date)} &bull; ${escapeHtml(o.customer.slot)}</p>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-semibold">Order Placed</span>
+                <strong class="text-maroon text-base">${formatINR(o.total)}</strong>
+              </div>
+            </div>
+            <div class="text-xs sm:text-sm text-espresso/85 space-y-1">
+              ${o.items.map((i) => `<div class="flex justify-between"><span>${escapeHtml(i.name)} × ${i.qty}</span><span>${formatINR(i.price * i.qty)}</span></div>`).join("")}
+            </div>
+            <div class="flex flex-wrap gap-2 pt-2">
+              <button type="button" data-view-receipt="${o.id}" class="px-3.5 py-1.5 rounded-full bg-cream hover:bg-amber-200/60 text-maroon text-xs font-semibold transition">View Receipt</button>
+              <button type="button" data-reorder="${o.id}" class="px-3.5 py-1.5 rounded-full bg-maroon hover:bg-maroon-light text-white text-xs font-semibold transition">Reorder Items</button>
+            </div>
+          </div>
+        `
+        )
+        .join("");
+    }
+
+    // Event Delegation
+    document.addEventListener("click", (e) => {
+      const navBtn = e.target.closest("[data-nav]");
+      if (navBtn) {
+        switchView(navBtn.dataset.nav);
+        return;
+      }
+
+      const catCard = e.target.closest("[data-select-cat]");
+      if (catCard) {
+        state.selectedCategory = catCard.dataset.selectCat;
+        state.showWishlistOnly = false;
+        switchView("shop");
+        return;
+      }
+
+      const pillCat = e.target.closest("[data-pill-cat]");
+      if (pillCat) {
+        state.selectedCategory = pillCat.dataset.pillCat;
+        state.showWishlistOnly = false;
+        renderProducts();
+        return;
+      }
+
+      if (e.target.closest("#pill-wishlist")) {
+        state.showWishlistOnly = !state.showWishlistOnly;
+        renderProducts();
+        return;
+      }
+
+      const openProd = e.target.closest("[data-open-product]");
+      if (openProd) {
+        openProductModal(openProd.dataset.openProduct);
+        return;
+      }
+
+      const addBtn = e.target.closest("[data-add-cart]");
+      if (addBtn) {
+        addToCart(addBtn.dataset.addCart, 1);
+        return;
+      }
+
+      const incBtn = e.target.closest("[data-cart-inc]");
+      if (incBtn) {
+        changeCartQty(incBtn.dataset.cartInc, 1);
+        return;
+      }
+
+      const decBtn = e.target.closest("[data-cart-dec]");
+      if (decBtn) {
+        changeCartQty(decBtn.dataset.cartDec, -1);
+        return;
+      }
+
+      const remBtn = e.target.closest("[data-cart-remove]");
+      if (remBtn) {
+        delete state.cart[remBtn.dataset.cartRemove];
+        safeSave(STORAGE_KEYS.cart, state.cart);
+        showToast("Removed item from cart");
+        updateAllUI();
+        return;
+      }
+
+      const wishBtn = e.target.closest("[data-toggle-wish]");
+      if (wishBtn) {
+        e.stopPropagation();
+        toggleWishlist(wishBtn.dataset.toggleWish);
+        return;
+      }
+
+      if (e.target.closest(".open-vendor-editor-btn") || e.target.closest("#open-vendor-editor-top")) {
+        openVendorEditor();
+        return;
+      }
+
+      const copyVendor = e.target.closest(".copy-vendor-btn");
+      if (copyVendor) {
+        const key = copyVendor.dataset.copyTarget;
+        copyText(state.vendor[key] || "", `Copied ${key}`);
+        return;
+      }
+
+      if (e.target.closest("#empty-cart-shop-btn")) {
+        document.getElementById("cart-overlay").classList.add("hidden");
+        switchView("shop");
+        return;
+      }
+
+      const viewRecBtn = e.target.closest("[data-view-receipt]");
+      if (viewRecBtn) {
+        const ord = state.orders.find((o) => o.id === viewRecBtn.dataset.viewReceipt);
+        if (ord) showReceiptModal(ord);
+        return;
+      }
+
+      const reorderBtn = e.target.closest("[data-reorder]");
+      if (reorderBtn) {
+        const ord = state.orders.find((o) => o.id === reorderBtn.dataset.reorder);
+        if (ord) {
+          ord.items.forEach((i) => {
+            state.cart[i.id] = (state.cart[i.id] || 0) + i.qty;
+          });
+          safeSave(STORAGE_KEYS.cart, state.cart);
+          updateAllUI();
+          document.getElementById("cart-overlay").classList.remove("hidden");
+          showToast("Items added back to your cart");
+        }
+      }
+    });
+
+    // Direct Controls
+    document.getElementById("open-cart-btn").addEventListener("click", () => {
+      document.getElementById("cart-overlay").classList.remove("hidden");
+    });
+    document.getElementById("mobile-cart-btn").addEventListener("click", () => {
+      document.getElementById("cart-overlay").classList.remove("hidden");
+    });
+    document.getElementById("close-cart-btn").addEventListener("click", () => {
+      document.getElementById("cart-overlay").classList.add("hidden");
+    });
+    document.getElementById("cart-overlay").addEventListener("click", (e) => {
+      if (e.target.id === "cart-overlay") e.target.classList.add("hidden");
+    });
+
+    document.getElementById("toggle-wishlist-filter").addEventListener("click", () => {
+      state.showWishlistOnly = true;
+      switchView("shop");
+    });
+
+    document.getElementById("search-input").addEventListener("input", (e) => {
+      state.searchQuery = e.target.value;
+      document.getElementById("clear-search-btn").classList.toggle("hidden", !state.searchQuery);
+      renderProducts();
+    });
+    document.getElementById("clear-search-btn").addEventListener("click", () => {
+      state.searchQuery = "";
+      document.getElementById("search-input").value = "";
+      document.getElementById("clear-search-btn").classList.add("hidden");
+      renderProducts();
+    });
+    document.getElementById("sort-select").addEventListener("change", (e) => {
+      state.sortBy = e.target.value;
+      renderProducts();
+    });
+
+    function resetShopFilters() {
+      state.selectedCategory = "all";
+      state.searchQuery = "";
+      state.showWishlistOnly = false;
+      document.getElementById("search-input").value = "";
+      document.getElementById("clear-search-btn").classList.add("hidden");
+      renderProducts();
+    }
+    document.getElementById("reset-filters-btn").addEventListener("click", resetShopFilters);
+    document.getElementById("empty-reset-btn").addEventListener("click", resetShopFilters);
+
+    document.getElementById("gift-wrap-toggle").addEventListener("change", (e) => {
+      state.giftWrap = e.target.checked;
+      renderBadgesAndCart();
+    });
+
+    // Product modal controls
+    document.getElementById("close-product-modal").addEventListener("click", () => {
+      document.getElementById("product-modal").classList.add("hidden");
+    });
+    document.getElementById("product-modal").addEventListener("click", (e) => {
+      if (e.target.id === "product-modal") e.target.classList.add("hidden");
+    });
+    document.getElementById("pm-qty-dec").addEventListener("click", () => {
+      state.activeProductQty = Math.max(1, state.activeProductQty - 1);
+      document.getElementById("pm-qty-val").textContent = String(state.activeProductQty);
+      syncProductModalAddLabel();
+    });
+    document.getElementById("pm-qty-inc").addEventListener("click", () => {
+      state.activeProductQty += 1;
+      document.getElementById("pm-qty-val").textContent = String(state.activeProductQty);
+      syncProductModalAddLabel();
+    });
+    function updateCustomPricePresets(val) {
+      document.querySelectorAll(".pm-preset-btn").forEach((btn) => {
+        const active = Number(btn.dataset.pricePreset) === Number(val);
+        btn.classList.toggle("bg-maroon", active);
+        btn.classList.toggle("text-white", active);
+        btn.classList.toggle("border-maroon", active);
+        btn.classList.toggle("bg-white", !active);
+      });
+    }
+    function syncProductModalAddLabel() {
+      const p = PRODUCTS.find((x) => x.id === state.activeProductId);
+      const btn = document.getElementById("pm-add-btn");
+      if (!p || !btn) return;
+      if (p.customPrice) {
+        const total = state.activeCustomPrice * state.activeProductQty;
+        btn.innerHTML = `<i data-lucide="shopping-bag" class="w-4 h-4"></i><span>Add ${formatINR(total)} Bunch to Cart</span>`;
+      } else {
+        btn.innerHTML = `<i data-lucide="shopping-bag" class="w-4 h-4"></i><span>Add to Cart</span>`;
+      }
+      lucide.createIcons();
+    }
+
+    document.getElementById("pm-price-presets").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-price-preset]");
+      if (!btn) return;
+      const val = Number(btn.dataset.pricePreset);
+      state.activeCustomPrice = val;
+      document.getElementById("pm-custom-price-input").value = String(val);
+      document.getElementById("pm-custom-price-error").classList.add("hidden");
+      updateCustomPricePresets(val);
+      syncProductModalAddLabel();
+    });
+
+    document.getElementById("pm-custom-price-input").addEventListener("input", (e) => {
+      const val = Math.round(Number(e.target.value));
+      const p = PRODUCTS.find((x) => x.id === state.activeProductId);
+      const minP = p?.minPrice || 10;
+      const errEl = document.getElementById("pm-custom-price-error");
+      if (!val || val < minP) {
+        errEl.classList.remove("hidden");
+        state.activeCustomPrice = minP;
+      } else {
+        errEl.classList.add("hidden");
+        state.activeCustomPrice = val;
+      }
+      updateCustomPricePresets(val);
+      syncProductModalAddLabel();
+    });
+
+    document.getElementById("pm-add-btn").addEventListener("click", () => {
+      if (state.activeProductId) {
+        addToCart(state.activeProductId, state.activeProductQty);
+        document.getElementById("product-modal").classList.add("hidden");
+      }
+    });
+
+    // Hero & Vendor quick actions
+    document.getElementById("hero-copy-phone").addEventListener("click", () => {
+      copyText(state.vendor.phone, "Phone number copied");
+    });
+    document.getElementById("hero-whatsapp-btn").addEventListener("click", () => {
+      openWhatsAppWithText(`Namaskara! I would like to order pooja items from ${state.vendor.storeName}.`);
+    });
+    document.getElementById("v-call-btn").addEventListener("click", () => {
+      const digits = sanitizePhoneForLink(state.vendor.phone);
+      if (digits) {
+        window.open(`tel:+${digits}`, "_self");
+      } else {
+        copyText(state.vendor.phone, "Add your real phone number via Edit Vendor Details");
+      }
+    });
+    document.getElementById("v-whatsapp-btn").addEventListener("click", () => {
+      openWhatsAppWithText(`Namaskara! I would like to enquire about pooja samagri from ${state.vendor.storeName}.`);
+    });
+
+    // Checkout Flow
+    document.getElementById("proceed-checkout-btn").addEventListener("click", () => {
+      const summary = getCartSummary();
+      if (summary.entries.length === 0) return;
+      document.getElementById("co-item-count").textContent = String(summary.itemCount);
+      document.getElementById("co-total-amount").textContent = formatINR(summary.total);
+      document.getElementById("cart-overlay").classList.add("hidden");
+      document.getElementById("checkout-modal").classList.remove("hidden");
+    });
+    document.getElementById("close-checkout-modal").addEventListener("click", () => {
+      document.getElementById("checkout-modal").classList.add("hidden");
+    });
+
+    document.getElementById("checkout-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const summary = getCartSummary();
+      if (summary.entries.length === 0) return;
+
+      const order = {
+        id: "ORD-" + Math.floor(100000 + Math.random() * 900000),
+        date: new Date().toLocaleString("en-IN", { day: "2-digit", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" }),
+        customer: {
+          name: document.getElementById("co-name").value.trim(),
+          phone: document.getElementById("co-phone").value.trim(),
+          address: document.getElementById("co-address").value.trim(),
+          slot: document.getElementById("co-slot").value,
+          payment: document.getElementById("co-payment").value,
+        },
+        items: summary.entries.map((en) => ({
+          id: en.item.id,
+          name: en.item.name,
+          price: en.item.price,
+          qty: en.qty,
+        })),
+        giftWrap: state.giftWrap,
+        delivery: summary.delivery,
+        subtotal: summary.subtotal,
+        total: summary.total,
+      };
+
+      state.orders.unshift(order);
+      safeSave(STORAGE_KEYS.orders, state.orders);
+      state.cart = {};
+      state.giftWrap = false;
+      document.getElementById("gift-wrap-toggle").checked = false;
+      safeSave(STORAGE_KEYS.cart, state.cart);
+
+      document.getElementById("checkout-modal").classList.add("hidden");
+      document.getElementById("checkout-form").reset();
+      updateAllUI();
+      showReceiptModal(order);
+    });
+
+    // Receipt Modal Controls
+    document.getElementById("close-receipt-modal").addEventListener("click", () => {
+      document.getElementById("receipt-modal").classList.add("hidden");
+    });
+    document.getElementById("rc-copy-btn").addEventListener("click", () => {
+      if (state.lastReceiptOrder) {
+        copyText(formatOrderSummaryText(state.lastReceiptOrder), "Order summary copied!");
+      }
+    });
+    document.getElementById("rc-whatsapp-btn").addEventListener("click", () => {
+      if (state.lastReceiptOrder) {
+        openWhatsAppWithText(formatOrderSummaryText(state.lastReceiptOrder));
+      }
+    });
+    document.getElementById("rc-print-btn").addEventListener("click", () => {
+      window.print();
+    });
+
+    // Vendor Editor Form
+    document.getElementById("close-vendor-modal").addEventListener("click", () => {
+      document.getElementById("vendor-modal").classList.add("hidden");
+    });
+    document.getElementById("vendor-modal").addEventListener("click", (e) => {
+      if (e.target.id === "vendor-modal") e.target.classList.add("hidden");
+    });
+    document.getElementById("vendor-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      state.vendor = {
+        storeName: document.getElementById("vf-storeName").value.trim() || DEFAULT_VENDOR.storeName,
+        ownerName: document.getElementById("vf-ownerName").value.trim() || DEFAULT_VENDOR.ownerName,
+        tagline: document.getElementById("vf-tagline").value.trim() || DEFAULT_VENDOR.tagline,
+        address: document.getElementById("vf-address").value.trim() || DEFAULT_VENDOR.address,
+        phone: document.getElementById("vf-phone").value.trim() || DEFAULT_VENDOR.phone,
+        whatsapp: document.getElementById("vf-whatsapp").value.trim() || DEFAULT_VENDOR.whatsapp,
+        email: document.getElementById("vf-email").value.trim() || DEFAULT_VENDOR.email,
+        upi: document.getElementById("vf-upi").value.trim() || DEFAULT_VENDOR.upi,
+        hours: document.getElementById("vf-hours").value.trim() || DEFAULT_VENDOR.hours,
+        gst: document.getElementById("vf-gst").value.trim() || DEFAULT_VENDOR.gst,
+        delivery: document.getElementById("vf-delivery").value.trim() || DEFAULT_VENDOR.delivery,
+      };
+      safeSave(STORAGE_KEYS.vendor, state.vendor);
+      document.getElementById("vendor-modal").classList.add("hidden");
+      renderVendorInfo();
+      showToast("Vendor details updated!");
+    });
+    document.getElementById("reset-vendor-btn").addEventListener("click", () => {
+      state.vendor = { ...DEFAULT_VENDOR };
+      safeSave(STORAGE_KEYS.vendor, state.vendor);
+      openVendorEditor();
+      renderVendorInfo();
+      showToast("Reset to default fields");
+    });
+
+    // Init
+    loadPersistedState();
+    updateAllUI();
+    switchView("home");
+  </script>
+</body>
+</html>
